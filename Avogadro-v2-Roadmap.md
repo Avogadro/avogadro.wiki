@@ -1,4 +1,3 @@
-# Top Needs for Avogadro 2.0 Beta Release (Prioritized)
 
 ## General needs:
 * Easy switch between modes - Marcus
