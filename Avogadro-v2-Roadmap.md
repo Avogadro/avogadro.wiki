@@ -1,23 +1,25 @@
-
 ## General needs:
-* Easy switch between modes - Marcus
+* Easy switch between view/edit modes - Marcus
+   * This needs to be transparent to the user
 * Hydrogen geometry - Geoff
    * ~~Formal charges, hybridization~~
    * Unit tests
 * Force field implementation (Lennard-Jones, UFF) - Geoff
-   * Adapted obmm Open Babel tool
+   * Adapt obmm Open Babel tool
    * Constraints
-   * Updated geometries (i.e., drag an atom - force reoptimize w/ AutoOpt tool)
+   * Updated geometries (i.e., drag an atom - force reoptimize w/ AutoOpt mode)
 * Edit features
    * ~~Undo / redo~~
-   * Cut / copy / paste
+      * Need menu items
+   * ~~Cut / copy / paste~~
 * Residue / fragment support
-* Auto un-gzip (Marcus)
 * Settings dialog (Marcus for initial implementation at least)
    * Download input generators
    * Download python IO layer
    * Search paths for fragments, etc.
    * Translations
+* Import / open files
+   * Auto un-gzip (Marcus)
 * Crash Reporter / Breakpad
    * App integration
    * Server integration
@@ -32,14 +34,26 @@
 * Eye candy interaction rendering
 
 ##Extension needs:
+* View along axes
+   * Re-center view
 * Improved force field
    * Auto-optimize
    * Freeze / constraints
-* Selection
+* Selection (by element, residue, etc.)
 * Properties Tables
    * Need bond, angle, torsion, non-bonded iterators (implemented with FF)
 * Spectra
 * Vibrations
+* Orbital table
+* Build features
+   * Insert SMILES
+   * Insert fragment
+   * Insert peptide (via FASTA format)
+   * Insert DNA/RNA
+   * Invert chirality
+* Open from MongoChem
+   * Fragments
+   * Crystal structures
 * Crystallography (Albert)
    * spglib
    * Perceive / Set spacegroup
@@ -70,10 +84,12 @@
    * Custom atomic colors
    * Custom radii
 * Menu reorganization 
-   * Help menu - has one on other platforms - guess you want more items than About?
-      * Links to website, etc.
+   * Help menu
+      * Links to website, manual, bug reporting, etc.
 * **Bug:** Multiple selected tools (e.g., draw + navigate highlighted) - Marcus
 * Mac polish - Geoff
+   * Info.plist (and other icons)
    * Missing dialog icon (Mac) - Geoff
    * ~~Remove Mac menu icons - Geoff~~
    * ~~Mac laptop keys (no 3-button mouse) - Geoff~~
+   * Fix high-resolution icons and rendering (Retina)
