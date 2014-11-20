@@ -67,7 +67,7 @@
    * Valence check
    * Hybridization
    * Partial charge
-* Merge VdW rendering (Auto, AO off, AO on)
+* Merge VdW rendering (Auto, AO off, AO on) - Tim
 * Volume density, contours (VTK integration) - Marcus
 * Fast wireframe
 * Dipole moment
