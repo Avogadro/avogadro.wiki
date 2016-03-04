@@ -1,11 +1,12 @@
 ## General needs:
 * [ ] Easy switch between view/edit modes - Marcus
    * This needs to be transparent to the user
+* [ ] Selection - Marcus
 * [ ] Hydrogen geometry - Geoff
    * [x] Formal charges, hybridization
    * [ ] Unit tests
 * [ ] Force field implementation (Lennard-Jones, UFF) - Geoff
-   * [ ] Adapt obmm Open Babel tool
+   * [ ] Adapt obmm Open Babel tool (IO with Cjson)
    * [ ] Constraints
    * [ ] Updated geometries (i.e., drag an atom - force reoptimize w/ AutoOpt mode)
 * Edit features
