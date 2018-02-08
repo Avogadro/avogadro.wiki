@@ -3,6 +3,3 @@ The Avogadro homepage is "http://avogadro.cc/":http://avogadro.cc/
 
 Avogadro.cc is intended mainly for end-users, with screencasts, tutorials, documentation, educational exercises, etc.
 
-These pages are intended to group development documentation and roadmaps.
-
-- Avogadro 2 Roadmap
